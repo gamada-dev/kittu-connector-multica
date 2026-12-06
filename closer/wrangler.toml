@@ -1,0 +1,19 @@
+name = "multica-closer"
+main = "src/index.ts"
+compatibility_date = "2026-10-01"
+# Cron only: no fetch handler, no public URL.
+workers_dev = false
+preview_urls = false
+
+[triggers]
+crons = ["* * * * *"]
+
+[observability]
+enabled = true
+
+# The Multica workspace, its squad and the squad leader (all ids are UUIDs; not secret). Secret: MULTICA_PAT (`wrangler secret put`).
+[vars]
+MULTICA_API_URL = "REPLACE_MULTICA_URL"
+MULTICA_WORKSPACE_ID = "REPLACE_WORKSPACE_ID"
+SQUAD_ID = "REPLACE_SQUAD_ID"
+LEAD_ID = "REPLACE_LEAD_ID"

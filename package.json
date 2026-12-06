@@ -1,0 +1,19 @@
+{
+  "name": "kittu-connector-multica",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Kittu connector plugin (retired): runs Kittu jobs as Multica issues",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "6.0.3",
+    "vitest": "4.1.11"
+  }
+}
